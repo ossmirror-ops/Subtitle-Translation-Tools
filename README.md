@@ -1,22 +1,32 @@
+<div align="center">
+
 # Subtitle Translation Tools
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab?style=flat-square)](https://www.python.org/)
-[![Framework](https://img.shields.io/badge/Framework-FastAPI-009688?style=flat-square)](https://fastapi.tiangolo.com/)
-[![Maintainer](https://img.shields.io/badge/Maintainer-%40ossmirror--ops-10b981?style=flat-square)](https://github.com/ossmirror-ops)
+<p>FastAPI SRT subtitle translation, two-stage contextual polishing, and local transcription pipeline.</p>
 
-FastAPI-based SRT subtitle translation, two-stage contextual polishing, and local speech transcription pipeline powered by OpenAI-compatible LLMs.
+<p>
+<img src="https://img.shields.io/badge/Python-3.10%2B-3776ab?style=flat-square" alt="Python"> <img src="https://img.shields.io/badge/Framework-FastAPI-009688?style=flat-square" alt="FastAPI">
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10b981?style=flat-square" alt="License"></a>
+</p>
+
+<p><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a></p>
+
+</div>
+
+---
 
 ## Overview
 
-Built for high-accuracy dialogue translation, Subtitle Translation Tools combines concurrent LLM translation with full-episode context profiling to preserve speaker tone, honorifics, and narrative consistency across long subtitle tracks.
+A web-driven subtitle engineering workbench combining concurrent OpenAI-compatible LLM translation (including xAI Grok) with whole-episode context profiling for natural dialogue consistency.
 
 ## Key Features
 
-- **SRT Management**: Import, inspect, inline-edit, and export standard `.srt` files via a modern web UI.
-- **Concurrent LLM Translation**: Streams real-time progress over WebSocket with support for OpenAI-compatible endpoints (including xAI Grok).
-- **Two-Stage Contextual Polishing**: Generates a global story/character glossary first, then refines translations for natural phrasing and consistency.
-- **Resume Mode**: Automatically skips already translated lines so interrupted jobs resume seamlessly.
-- **Local Transcription**: Integrates local speech-to-text generation for videos without embedded subtitles.
+| Capability | Description |
+|---|---|
+| **SRT Workbench** | Import, inline-edit, diff, and export standard `.srt` tracks from the browser. |
+| **Concurrent LLM Pipeline** | High-throughput batch translation with real-time WebSocket progress streaming. |
+| **Two-Stage Polishing** | Builds a full-episode glossary first, then refines phrasing for spoken naturalness. |
+| **Resume & Transcription** | Resumes unfinished jobs seamlessly and integrates local speech-to-text transcription. |
 
 ## Quick Start
 
@@ -27,6 +37,10 @@ pip install -r requirements.txt
 uvicorn app.main:app --reload
 ```
 
-## Maintainer
+## Security
 
-Maintained by [David Martinez (`@ossmirror-ops`)](https://github.com/ossmirror-ops) · [ossmirror.org](https://ossmirror.org)
+Please review [SECURITY.md](SECURITY.md) or email `security@ossmirror.org` for responsible disclosure.
+
+## License
+
+Distributed under the [MIT License](LICENSE). Copyright &copy; 2026 [David Martinez (`@ossmirror-ops`)](https://github.com/ossmirror-ops) · [ossmirror.org](https://ossmirror.org).
